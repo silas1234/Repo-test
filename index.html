@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Hjemmesidetest</title>
+
+    <style>
+
+    body {
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 1.0rem;
+        line-height: 1.5; 
+        background-color: #121212;
+        color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+        color: #a98aff;
+    }
+    
+    ul {
+    list-style-type: square;
+    }
+
+    a:hover {
+    color: orange;
+    text-decoration: underline;
+    transition: color 0.2s;
+    }
+
+    h1:hover {
+    color: orange;
+    }
+
+    .title {
+    color: white;
+    }
+
+    .title .hover {
+    display: none;
+    }
+
+    .title:hover {
+    color: orange;
+    }
+
+    .title:hover .normal {
+    display: none;
+    }
+
+    .title:hover .hover {
+    display: inline;
+    }
+
+    .title {
+    color: #a98aff;
+    transition: color 0.2s;
+    }
+    
+    .divider {
+    border: none;
+    height: 1.5px;
+    background-color: white;
+    margin: 12px 0;
+    }
+
+    .box1 {
+    width: 750px;
+    padding: 18px;
+    margin-bottom: 10px;
+    background-color: #f4f2c3;
+    border: 2px dashed #af3636;
+    color: black;
+    font-size: 0.800rem;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: 350px;
+    }
+
+    .box2 {
+    width: 520px;
+    max-width: 100%;
+    padding: 18px;
+    margin-bottom: 10px;
+    background-color: #a2d1e1;
+    border: 2px solid #172327;
+      border-top: 10px double #172327;
+      border-bottom: 10px double #172327;
+    color: black;
+    font-size: 0.800rem;
+    box-sizing: border-box;
+    margin-left: 30px;
+    margin-right: auto;
+    }
+
+    .box3 {
+    width: 800px;
+    max-width: 100%;
+    padding: 18px;
+    margin-bottom: 10px;
+    background-color: #be8c7a;
+    border: 5px solid #4a2814;
+    color: black;
+    font-size: 0.800rem;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: 30px;
+    }
+
+
+    .blue-header {
+    background-color: #8befc0;
+    }
+
+    .blue-header h2 {
+    color: black;
+    font-size: 25px;
+    margin: 0;
+    }
+
+    
+    .float-section {
+    margin-top: 60px;
+    overflow: hidden;
+    }
+
+    .float-header {
+    background-color: #fff3c4;
+    }
+
+    .float-header h2 {
+    color: black;
+    font-size: 25px;
+    margin: 0;
+    }
+
+    .float-content {
+    background-color: #b4491e;
+    color: black;
+    }
+
+    .float-article {
+    display: flow-root;
+    margin-bottom: 1px;
+    }
+
+    .float-article:last-child {
+    margin-bottom: 0;
+    }
+
+    .float-left {
+    float: left;
+    width: 200px;
+    height: auto;
+    }
+
+    .float-right {
+    float: right;
+    width: 200px;
+    height: auto;
+    }
+
+
+
+    .position-section {
+    position: relative;
+    min-height: 500px;
+    margin-top: 60px;
+    }
+
+    .position-box {
+        width: 400px;
+        max-width: 90vw;
+        padding: 20px;
+        color: black;
+        box-sizing: border-box;
+    }
+
+    .box2-absolute {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        background-color: #a2d1e1;
+        border: 2px solid #172327;
+        border-top: 10px double #172327;
+        border-bottom: 10px double #172327;
+    }
+
+    .box3-relative {
+        width: 480px;
+        position: relative;
+        top: 120px;
+        left: 20px;
+
+        background-color: #be8c7a;
+        border: 4px solid #4a2814;
+    }
+
+    .box1-fixed {
+        width: 550px;
+        position: fixed;
+        bottom: 20px;
+        left: 50px;
+
+        background-color: #f4f2c3;
+        border: 2px dashed #af3636;
+        z-index: 10;
+    }
+
+
+    </style>
+    
+
+  </head>
+
+
+
+
+  <body>
+    <header>
+      <h1 class="title">
+          Hello World
+          <span class="normal">😎</span>
+          <span class="hover">😳</span>
+      </h1>
+    </header>
+    <main>
+      <section>
+        <h2>Hello world</h2>
+        <p>hello world part 2</p>
+        <img src="images/photo1.jpg" alt="Photo" width="300">
+        <br>
+        <a href="https://www.proces.silasnormann.com">Procesportfolio</a>
+          <h2>Mine yndlingsfarver</h2>
+            <ol>
+              <li>Blå</li>
+              <li>Grøn</li>
+              <li>Rød</li>
+            </ol>
+          <h2>Min indkøbsliste</h2>
+            <ul>
+              <li>Mælk</li>
+              <li>Brød</li>
+              <li>Æg</li>
+            </ul>
+        <br>
+      </section>
+   
+        <div class="box box1">
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+          Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+          when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy Lorem Ipsum is simply dummy text of 
+          the printing and typesetting industry.text for Letraset's Body Type sheets. text for Lheets. text for Letraseetraset's  Type sheets. 
+          text for Letraset's Letraset
+        </p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="box box2">
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+          Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+          when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy Lorem Ipsum 
+          is simply dummy text of the printing and typesetting industry.
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          and scrambled it to make dummy Lorem Ipsum 
+          is simply dummy text of the printing and typesetting industry.
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+          text for Letraset's Body Type sheets. 
+        </p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="box box3">
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+          Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+          when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy  James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy 
+          text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+          when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy 
+          text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+          when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+          took a 1914 Cicero translation and scrambled it to make dummy 
+          text for Letraset's Body Type sheets.
+        </p>
+        </div>
+
+
+        <section class="float-section">
+
+            <header class="blue-header">
+                <h2>My Website</h2>
+            </header>
+            <header class="float-header">
+                <h2>Helloword</h2>
+            </header>
+
+            <div class="float-content">
+
+                <div class="float-article">
+                    <img src="images/photo1.jpg"
+                        alt="Computer"
+                        class="float-left">
+
+                    <p>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+                        Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy  James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheetsLorem Ipsum is simply dummy text of the printing and typesetting industry. 
+                        Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy  James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets
+                    </p>
+                </div>
+
+                <div class="float-article">
+                    <img src="images/photo1.jpg"
+                        alt="Webdesign"
+                        class="float-right">
+
+                    <p>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+                        Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy  James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheetsLorem Ipsum is simply dummy text of the printing and typesetting industry. 
+                        Lorem Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy  James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets. m Ipsum has been the industry's standard dummy text ever since 1966, 
+                        when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, 
+                        took a 1914 Cicero translation and scrambled it to make dummy 
+                        text for Letraset's Body Type sheets
+                    </p>
+                </div>
+
+            </div>
+
+          </section>  
+
+
+          <div class="position-section">
+
+              <div class="position-box box1-fixed">
+                  <p>Box 1 - her er lidt tekst i boks1</p>
+              </div>
+
+              <div class="position-box box2-absolute">
+                  <p>Box 2 - her er lidt tekst i boks2</p>
+              </div>
+
+              <div class="position-box box3-relative">
+                  <p>Box 3 - her er lidt tekst i boks3</p>
+              </div>
+
+          </div>
+
+    </main>
+
+        
+        <br>
+    <footer>
+      <p>Footer</p>
+    </footer>
+
+
+
+  </body>
+</html>
